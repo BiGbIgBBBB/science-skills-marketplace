@@ -2,11 +2,11 @@
   "upstreams": {
     "kdense": {
       "repo": "https://github.com/K-Dense-AI/scientific-agent-skills.git",
-      "commit": "4c84072e38c381581b8217a314211d24cc20a4d3"
+      "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368"
     },
     "nature": {
       "repo": "https://github.com/Yuan1z0825/nature-skills.git",
-      "commit": "91f6da071e3b45b633cc75aaac52e19d3660d468"
+      "commit": "497aced63d4e31d4f433c63ba28fd5d217e3378e"
     },
     "humanizer": {
       "repo": "https://github.com/AIScientists-Dev/academic-humanizer.git",

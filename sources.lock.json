@@ -6,11 +6,11 @@
     },
     "nature": {
       "repo": "https://github.com/Yuan1z0825/nature-skills.git",
-      "commit": "2b72399b117c475ea1d1854695a00369e18288d2"
+      "commit": "c6c803f9eb1174d82d4935e8134016d464048991"
     },
     "humanizer": {
       "repo": "https://github.com/AIScientists-Dev/academic-humanizer.git",
-      "commit": "94b88b23703bed7df507acae7d6d5876209a0cdf"
+      "commit": "4055cde3ef36c60e2deffde5eb73a50bc0d27c64"
     }
   },
   "photonics-oct": {
@@ -81,6 +81,6 @@
   "academic-research-skills": {
     "external": true,
     "repo": "Imbad0202/academic-research-skills",
-    "commit": "d03c5ed3b0d2f23e94bd695190963145feb7d95a"
+    "commit": "c9b13b7bc5b7e303f98bd9f9e308435b513876a9"
   }
 }

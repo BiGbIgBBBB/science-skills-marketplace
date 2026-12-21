@@ -2,7 +2,7 @@
   "upstreams": {
     "kdense": {
       "repo": "https://github.com/K-Dense-AI/scientific-agent-skills.git",
-      "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
+      "commit": "e4e38c16181e688f379e7fbe287a9fae882b447d"
     },
     "nature": {
       "repo": "https://github.com/Yuan1z0825/nature-skills.git",
@@ -81,6 +81,6 @@
   "academic-research-skills": {
     "external": true,
     "repo": "Imbad0202/academic-research-skills",
-    "commit": "8a70cb5a6e0a65ed884cc17478533eb655dcdf02"
+    "commit": "03fec682c90232eb16699b994a6571434ac79e75"
   }
 }

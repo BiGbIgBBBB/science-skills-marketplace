@@ -6,7 +6,7 @@
     },
     "nature": {
       "repo": "https://github.com/Yuan1z0825/nature-skills.git",
-      "commit": "4924448ea5bead6c0727f2bd28adf98a16cc32b1"
+      "commit": "bbfb140bf5ce6172eac39a92f705cd187d0402bf"
     },
     "humanizer": {
       "repo": "https://github.com/AIScientists-Dev/academic-humanizer.git",
@@ -81,6 +81,6 @@
   "academic-research-skills": {
     "external": true,
     "repo": "Imbad0202/academic-research-skills",
-    "commit": "03fec682c90232eb16699b994a6571434ac79e75"
+    "commit": "8fe2f06ed7059b66aa07f40e0ecbfdfb4189dfbb"
   }
 }

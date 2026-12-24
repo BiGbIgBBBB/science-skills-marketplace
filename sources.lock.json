@@ -10,7 +10,7 @@
     },
     "humanizer": {
       "repo": "https://github.com/AIScientists-Dev/academic-humanizer.git",
-      "commit": "4055cde3ef36c60e2deffde5eb73a50bc0d27c64"
+      "commit": "63e1582601e48ca227b47be447007ad321dd85e4"
     }
   },
   "photonics-oct": {
@@ -81,6 +81,6 @@
   "academic-research-skills": {
     "external": true,
     "repo": "Imbad0202/academic-research-skills",
-    "commit": "0d9b09564fc85049a959973f3199411fadad7628"
+    "commit": "66beb721a5c5d7611a2da883dbd189020c846b98"
   }
 }

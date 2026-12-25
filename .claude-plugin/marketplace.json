@@ -59,7 +59,7 @@
       "name": "nature-skills",
       "source": "./plugins/nature-skills",
       "description": "Manuscript workflow: drafting, polishing and zh-to-en translation, figure QA, reference verification, mock review, response to reviewers, data-availability statements and deep paper reading.",
-      "version": "1.20261223.1456",
+      "version": "1.20261225.1450",
       "category": "science",
       "keywords": [
         "manuscript",

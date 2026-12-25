@@ -6,7 +6,7 @@
     },
     "nature": {
       "repo": "https://github.com/Yuan1z0825/nature-skills.git",
-      "commit": "14e087af4d798b2b096c7bd1f4d6d31e3ac928f5"
+      "commit": "f8896bc3cd762aedb1cd5297174574ea9e36da18"
     },
     "humanizer": {
       "repo": "https://github.com/AIScientists-Dev/academic-humanizer.git",
@@ -56,8 +56,8 @@
     ]
   },
   "nature-skills": {
-    "version": "1.20261223.1456",
-    "hash": "7d1520c224dd6f6135d53b9a39c1d548f7395703fa412c792cb14dcd3c6cdff3",
+    "version": "1.20261225.1450",
+    "hash": "02293759caa05f817ada8e60c946c5c0d38b23ebc46911b4403e481e061c813a",
     "skills": [
       "nature-shared",
       "nature-writing",
@@ -81,6 +81,6 @@
   "academic-research-skills": {
     "external": true,
     "repo": "Imbad0202/academic-research-skills",
-    "commit": "66beb721a5c5d7611a2da883dbd189020c846b98"
+    "commit": "8f7de0bde38beef44945fea96c72f13b655a6287"
   }
 }

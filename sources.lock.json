@@ -2,11 +2,11 @@
   "upstreams": {
     "kdense": {
       "repo": "https://github.com/K-Dense-AI/scientific-agent-skills.git",
-      "commit": "e4e38c16181e688f379e7fbe287a9fae882b447d"
+      "commit": "cf1d86a151032053f89089b79f24642240b754cb"
     },
     "nature": {
       "repo": "https://github.com/Yuan1z0825/nature-skills.git",
-      "commit": "f8896bc3cd762aedb1cd5297174574ea9e36da18"
+      "commit": "58efb6b443c25ce1e2a1dcbae200986f90310acc"
     },
     "humanizer": {
       "repo": "https://github.com/AIScientists-Dev/academic-humanizer.git",
@@ -56,8 +56,8 @@
     ]
   },
   "nature-skills": {
-    "version": "1.20261225.1450",
-    "hash": "02293759caa05f817ada8e60c946c5c0d38b23ebc46911b4403e481e061c813a",
+    "version": "1.20261228.1754",
+    "hash": "9f9411e738a4aad0e6e5deae4bda49327a3dde4aeeb32b37e0e8316263e21d84",
     "skills": [
       "nature-shared",
       "nature-writing",
@@ -81,6 +81,6 @@
   "academic-research-skills": {
     "external": true,
     "repo": "Imbad0202/academic-research-skills",
-    "commit": "5eb1e98ca6b98bbf47069ef25896ec1c675ea070"
+    "commit": "48e8cea942ecc16f236aff261e5f7b118f1b88c9"
   }
 }
